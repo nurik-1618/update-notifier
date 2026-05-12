@@ -48,8 +48,6 @@ test('use pretty boxen message by default', t => {
 	const notifier = new Control();
 	notifier.notify({defer: false, isGlobal: true});
 
-	console.log('d', errorLogs);
-
 	t.is(stripAnsi(errorLogs), `
    ╭───────────────────────────────────────────────────╮
    │                                                   │
